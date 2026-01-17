@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*::before,
+*::after{
+  box-sizing: border-box;
+}
+
+:root{
+  --brand-color: #EF5F4C;
+  --background-color: #FFFFFF;
+  --surface-color: #F5F5F5;
+  --skeleton-color: #D9D9D9;
+  --shape-transparency: hsla(0, 0%, 100%, 0.562);
+  --text-color-primary: #313131;
+  --text-color-secondary: #6C6C6C;
+
+  --font-family: "Poppins", sans-serif;
+  --h1: bold 2rem/1.25 var(--font-family);
+  --text-md: normal 0.875rem/1.7 var(--font-family);
+  --text-sm: normal 0.75rem/1.7 var(--font-family);
+}
+
+body{
+  font: var(--text-md);
+  background-color: var(--background-color);
+}
