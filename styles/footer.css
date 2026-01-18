@@ -1,0 +1,28 @@
+footer{
+  display: grid;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+  color: var(--text-color-secondary);
+
+  & div:nth-child(1){
+
+    & p{
+      margin-bottom: 1rem;
+    }
+  }
+}
+
+@media (width >= 80em){
+  footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.59375rem 2rem;
+
+    & div:nth-child(2){
+      display: flex;
+      gap: 1rem;
+    }
+  }
+}
