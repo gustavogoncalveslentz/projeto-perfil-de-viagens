@@ -1,0 +1,26 @@
+.header-bg-color{
+  background-color: var(--surface-color);
+}
+
+header{
+  padding-block: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (width >= 80em){
+  header{
+    padding-block: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    & div:nth-child(2){
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+  }
+}

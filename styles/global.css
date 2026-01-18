@@ -22,9 +22,20 @@
   --h1: bold 2rem/1.25 var(--font-family);
   --text-md: normal 0.875rem/1.7 var(--font-family);
   --text-sm: normal 0.75rem/1.7 var(--font-family);
+
+  --px-lg: 1rem;
 }
 
 body{
   font: var(--text-md);
   background-color: var(--background-color);
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover{
+  color: var(--brand-color);
 }

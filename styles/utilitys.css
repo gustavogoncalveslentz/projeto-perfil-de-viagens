@@ -1,0 +1,19 @@
+.container{
+  --max-width: 375px;
+  width: min(var(--max-width), 100% - var(--px-lg) * 2);
+  margin-inline: auto;
+}
+
+.desktop-only{
+  display: none;
+}
+
+@media (width >= 80em){
+  & .container{
+    --max-width: 80rem;
+  }
+
+  .desktop-only{
+    display: initial;
+  }
+}
