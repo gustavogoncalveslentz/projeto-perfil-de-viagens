@@ -1,0 +1,55 @@
+.profile{
+  display: grid;
+  grid-auto-flow: row;
+  gap: 2rem;
+  padding: 2rem;
+
+  & .profile-and-text{
+
+    & img{
+      margin-bottom: 1rem;
+    }
+
+    & h1{
+      font: var(--h1);
+      color: var(--text-color-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    & p{
+      font: var(--text-md);
+      color: var(--text-color-secondary);
+    }
+  }
+
+  & .information{
+
+    & ul{
+      display: grid;
+      gap: 1rem;
+    }
+
+    & li{
+      color: var(--text-color-secondary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+  }
+}
+
+@media (width >= 80em){
+  & .profile{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 10.25rem;
+
+    & .profile-and-text{
+      width: 37rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+  }
+}

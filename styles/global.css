@@ -39,3 +39,7 @@ a{
 a:hover{
   color: var(--brand-color);
 }
+
+ul[role="list"]{
+  list-style: none;
+}
